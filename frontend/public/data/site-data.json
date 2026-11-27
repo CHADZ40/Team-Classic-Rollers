@@ -500,9 +500,17 @@
     "jojo": {
       "games": [],
       "attendance": {
-        "present": 1,
-        "total": 1,
+        "present": 2,
+        "absent": 0,
+        "total": 2,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "present"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -536,9 +544,17 @@
         }
       ],
       "attendance": {
-        "present": 1,
-        "total": 1,
+        "present": 2,
+        "absent": 0,
+        "total": 2,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "present"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -559,9 +575,17 @@
         }
       ],
       "attendance": {
-        "present": 1,
-        "total": 1,
+        "present": 2,
+        "absent": 0,
+        "total": 2,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "present"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -576,8 +600,16 @@
       "games": [],
       "attendance": {
         "present": 1,
+        "absent": 0,
         "total": 1,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -599,8 +631,16 @@
       ],
       "attendance": {
         "present": 1,
+        "absent": 0,
         "total": 1,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -615,24 +655,50 @@
       "games": [],
       "attendance": {
         "present": 0,
+        "absent": 0,
         "total": 0,
-        "sessions": []
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          }
+        ]
       }
     },
     "neo-eric-monyratanak": {
       "games": [],
       "attendance": {
         "present": 0,
+        "absent": 0,
         "total": 0,
-        "sessions": []
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          }
+        ]
       }
     },
     "vong-sokvattanac": {
       "games": [],
       "attendance": {
         "present": 1,
+        "absent": 0,
         "total": 1,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -654,8 +720,16 @@
       ],
       "attendance": {
         "present": 1,
+        "absent": 0,
         "total": 1,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -670,8 +744,16 @@
       "games": [],
       "attendance": {
         "present": 1,
+        "absent": 0,
         "total": 1,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -693,9 +775,17 @@
         }
       ],
       "attendance": {
-        "present": 1,
-        "total": 1,
+        "present": 2,
+        "absent": 0,
+        "total": 2,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "present"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -710,8 +800,17 @@
       "games": [],
       "attendance": {
         "present": 0,
+        "absent": 0,
         "total": 0,
-        "sessions": []
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          }
+        ]
       }
     },
     "roth-pisey": {
@@ -725,8 +824,16 @@
       ],
       "attendance": {
         "present": 1,
+        "absent": 0,
         "total": 1,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -761,8 +868,17 @@
       ],
       "attendance": {
         "present": 0,
+        "absent": 0,
         "total": 0,
-        "sessions": []
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          }
+        ]
       }
     },
     "srun-sophea": {
@@ -782,8 +898,16 @@
       ],
       "attendance": {
         "present": 1,
+        "absent": 0,
         "total": 1,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -798,8 +922,17 @@
       "games": [],
       "attendance": {
         "present": 0,
+        "absent": 0,
         "total": 0,
-        "sessions": []
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          }
+        ]
       }
     },
     "sophal-mony": {
@@ -812,9 +945,17 @@
         }
       ],
       "attendance": {
-        "present": 1,
-        "total": 1,
+        "present": 2,
+        "absent": 0,
+        "total": 2,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "present"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -837,8 +978,17 @@
       ],
       "attendance": {
         "present": 0,
+        "absent": 0,
         "total": 0,
-        "sessions": []
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          }
+        ]
       }
     },
     "sovannaroth-long": {
@@ -852,8 +1002,16 @@
       ],
       "attendance": {
         "present": 1,
+        "absent": 0,
         "total": 1,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -868,16 +1026,34 @@
       "games": [],
       "attendance": {
         "present": 0,
+        "absent": 0,
         "total": 0,
-        "sessions": []
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          }
+        ]
       }
     },
     "sim-sreynin": {
       "games": [],
       "attendance": {
         "present": 0,
+        "absent": 0,
         "total": 0,
-        "sessions": []
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "open"
+          }
+        ]
       }
     },
     "lyhour-roeun": {
@@ -897,9 +1073,17 @@
         }
       ],
       "attendance": {
-        "present": 1,
-        "total": 1,
+        "present": 2,
+        "absent": 0,
+        "total": 2,
         "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "present"
+          },
           {
             "id": "002a8147-deda-4f32-ab63-cb897895ad19",
             "title": "Training",
@@ -913,9 +1097,18 @@
     "daravan-bun": {
       "games": [],
       "attendance": {
-        "present": 0,
-        "total": 0,
-        "sessions": []
+        "present": 1,
+        "absent": 0,
+        "total": 1,
+        "sessions": [
+          {
+            "id": "b90af577-f347-4a76-ad58-8631231cbef3",
+            "title": "Training",
+            "date": "2026-11-27",
+            "location": "",
+            "status": "present"
+          }
+        ]
       }
     }
   },
@@ -936,5 +1129,5 @@
       "average": 180
     }
   },
-  "publishedAt": "2026-11-11T14:22:01.537Z"
+  "publishedAt": "2026-11-27T14:04:39.598Z"
 }
